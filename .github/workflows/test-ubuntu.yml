@@ -1,0 +1,8 @@
+name: test-ubuntu
+on:
+  workflow_dispatch:
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "ubuntu runner ALIVE $(date -u)" && uname -a
